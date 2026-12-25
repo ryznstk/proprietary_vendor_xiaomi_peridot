@@ -67,6 +67,7 @@ sigreturn: 1
 clock_gettime: 1
 futex: 1
 getpid: 1
+getppid: 1
 gettid: 1
 pipe2: 1
 recvmsg: 1
@@ -81,3 +82,7 @@ geteuid32: 1
 getgid32: 1
 getegid32: 1
 getgroups32: 1
+
+# SIGSYS due to seccomp crash
+uname: 1
+setsockopt: 1
