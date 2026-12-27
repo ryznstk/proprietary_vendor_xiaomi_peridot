@@ -1784,6 +1784,7 @@ PRODUCT_PACKAGES += \
     lib-imsvtextutils \
     lib-imsvtutils \
     libdiag_system \
+    libSurfaceUtil_jni \
     libimsmedia_jni \
     libmmosal \
     libmmparser_lite \
@@ -2477,6 +2478,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libcamxexternalformatutils_so \
     vendor_lib64_rfs_dsp_libbitml_nsp_75na_skel_so \
     vendor_lib64_rfs_dsp_libqsegnetengine_dsp_skel_so \
+    system_ext_priv-app_ims_lib_arm64_libSurfaceUtil_jni_so \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
     system_ext_priv-app_WfdService_lib_arm64_libwfdnative_so \
     vendor_lib64_libEGL_adreno_so \
